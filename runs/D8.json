@@ -1,0 +1,1 @@
+[{"D": 8, "pred": "x", "v_loss": 0.33398, "sliced_w1": 0.0517, "off_subspace_rms": 0.0033}, {"D": 8, "pred": "eps", "v_loss": 0.35611, "sliced_w1": 0.0618, "off_subspace_rms": 0.0147}, {"D": 8, "pred": "v", "v_loss": 0.34464, "sliced_w1": 0.0284, "off_subspace_rms": 0.0081}]
